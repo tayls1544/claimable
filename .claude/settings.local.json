@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''''EOF''''\nInitial commit: Claimable mobile app - Phase 1 (MVP UI)\n\n- Complete React Native + Expo project setup with TypeScript\n- Bottom tab + stack navigation architecture\n- 5 settlement types with mock data (PPI, flights, energy, mortgages, consumer)\n- Full screen flow: Discovery → Eligibility → Claim Letter → Wallet\n- Design system components (Button, Card, Input, Header, Badge)\n- Multi-step eligibility checker with dynamic questions\n- Claims tracker with status timeline\n- User profile setup and settings\n- Professional claim letter generation utilities\n- Date and currency formatting utilities\n- Complete type safety with TypeScript interfaces\n- Mock data for 5 settlements, 40+ questions, 2 sample claims\n\nReady for Phase 2: Backend API integration, Claude API for claim generation, user authentication\n\n🤖 Generated with Claude Code\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git config:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
